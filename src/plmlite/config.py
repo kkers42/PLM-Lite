@@ -54,11 +54,13 @@ DB_PATH: Path = Path(
 # e.g.  vault_windows_path = K:\NXFiles
 VAULT_WINDOWS_PATH: str = _get(_cfg, "vault_windows_path", "PLMLITE_VAULT_WINDOWS_PATH", "")
 
-# Per-user temp directory base: C:\Users\{username}\PLMTemp\
+# Per-user temp directory base: C:\Users\{username}\PLMTemp\ by default.
 # Each OS user on any machine gets their own temp space.
-TEMP_BASE_PATH: Path = Path(
-    os.environ.get("USERPROFILE", os.path.expanduser("~"))
-) / "PLMTemp"
+# Override with temp_dir / PLMLITE_TEMP_DIR, e.g. D:\PLMTemp
+TEMP_BASE_PATH: Path = Path(_get(
+    _cfg, "temp_dir", "PLMLITE_TEMP_DIR",
+    str(Path(os.environ.get("USERPROFILE", os.path.expanduser("~"))) / "PLMTemp"),
+))
 
 # Assembly revision rule — which revision of child components to load into temp
 # Options: "latest_created" | "latest_working" | "latest_released"

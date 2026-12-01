@@ -36,7 +36,11 @@ app.add_middleware(
 )
 
 
-TEMP_DIR = Path(os.environ.get("USERPROFILE", Path.home())) / "PLMTemp"
+# Override with PLMLITE_TEMP_DIR (e.g. D:\PLMTemp); default %USERPROFILE%\PLMTemp
+TEMP_DIR = Path(
+    os.environ.get("PLMLITE_TEMP_DIR")
+    or Path(os.environ.get("USERPROFILE", Path.home())) / "PLMTemp"
+)
 
 
 class OpenRequest(BaseModel):
