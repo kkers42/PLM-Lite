@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "plmlite"
-version = "3.0.0"
+version = "2.2.2"  # PEP 440 form of VERSION (02.002.002)
 authors = [
     { name = "Your Name", email = "you@example.com" }
 ]

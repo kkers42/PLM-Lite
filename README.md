@@ -4,7 +4,7 @@
 
 Designed for small engineering teams (1–10 people) who need version control, check-in/check-out, BOM management, and lifecycle tracking — without the cost or complexity of Teamcenter or a full PDM server.
 
-**v3.0.0** introduces a fully rewritten desktop GUI, multi-machine support, automatic BOM sync from NX part files, a local temp-dir checkout workflow, and a background watcher that auto-pushes saves back to the vault.
+**v2.2.2** (`02.002.002`) introduces a fully rewritten desktop GUI, multi-machine support, automatic BOM sync from NX part files, a local temp-dir checkout workflow, and a background watcher that auto-pushes saves back to the vault.
 
 ---
 
@@ -347,8 +347,8 @@ The workflow at [.github/workflows/build.yml](.github/workflows/build.yml) build
 To create a versioned release:
 
 ```bash
-git tag v3.0.0
-git push origin v3.0.0
+git tag v02.002.002
+git push origin v02.002.002
 ```
 
 ---
@@ -369,4 +369,4 @@ MIT License — see [LICENSE](LICENSE) for details.
 
 ---
 
-**PLM Lite v3.0.0** · Python + CustomTkinter + SQLite · [GitHub](https://github.com/kkers42/PLM-Lite) · [Issues](https://github.com/kkers42/PLM-Lite/issues)
+**PLM Lite v2.2.2** · Python + CustomTkinter + SQLite · [GitHub](https://github.com/kkers42/PLM-Lite) · [Issues](https://github.com/kkers42/PLM-Lite/issues)

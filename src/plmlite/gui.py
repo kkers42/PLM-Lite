@@ -1,4 +1,4 @@
-"""PLM Lite v3.0.0 — Desktop GUI (CustomTkinter, dark theme).
+"""PLM Lite v2.2.2 — Desktop GUI (CustomTkinter, dark theme).
 
 Screens:
   Parts      — item list + tabbed detail (files, revisions, details)
@@ -31,7 +31,7 @@ from .database import Database
 ctk.set_appearance_mode("dark")
 ctk.set_default_color_theme("blue")
 
-_VERSION = "3.0.0"
+_VERSION = "2.2.2"
 
 # Raw color constants (used where CTk doesn't provide a widget)
 C_BG        = "#1a1f2e"
